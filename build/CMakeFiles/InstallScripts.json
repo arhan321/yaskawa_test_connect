@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/root/ymconnect/HelloYMConnect/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
