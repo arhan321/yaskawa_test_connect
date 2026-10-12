@@ -1,0 +1,1 @@
+/usr/bin/c++ -O3 -DNDEBUG -Wl,--dependency-file=CMakeFiles/RMSCollector.dir/link.d CMakeFiles/RMSCollector.dir/HelloYMConnect.cpp.o -o RMSCollector  -Wl,-rpath,/root/ymconnect/HelloYMConnect /root/ymconnect/HelloYMConnect/libYMConnect.so

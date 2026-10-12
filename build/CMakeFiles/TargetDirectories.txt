@@ -1,3 +1,3 @@
-/root/ymconnect/HelloYMConnect/build/CMakeFiles/HelloYMConnect.dir
+/root/ymconnect/HelloYMConnect/build/CMakeFiles/RMSCollector.dir
 /root/ymconnect/HelloYMConnect/build/CMakeFiles/edit_cache.dir
 /root/ymconnect/HelloYMConnect/build/CMakeFiles/rebuild_cache.dir

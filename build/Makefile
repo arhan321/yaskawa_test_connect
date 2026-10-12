@@ -117,24 +117,24 @@ depend:
 .PHONY : depend
 
 #=============================================================================
-# Target rules for targets named HelloYMConnect
+# Target rules for targets named RMSCollector
 
 # Build rule for target.
-HelloYMConnect: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 HelloYMConnect
-.PHONY : HelloYMConnect
+RMSCollector: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 RMSCollector
+.PHONY : RMSCollector
 
 # fast build rule for target.
-HelloYMConnect/fast:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/HelloYMConnect.dir/build.make CMakeFiles/HelloYMConnect.dir/build
-.PHONY : HelloYMConnect/fast
+RMSCollector/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/RMSCollector.dir/build.make CMakeFiles/RMSCollector.dir/build
+.PHONY : RMSCollector/fast
 
 HelloYMConnect.o: HelloYMConnect.cpp.o
 .PHONY : HelloYMConnect.o
 
 # target to build an object file
 HelloYMConnect.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/HelloYMConnect.dir/build.make CMakeFiles/HelloYMConnect.dir/HelloYMConnect.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/RMSCollector.dir/build.make CMakeFiles/RMSCollector.dir/HelloYMConnect.cpp.o
 .PHONY : HelloYMConnect.cpp.o
 
 HelloYMConnect.i: HelloYMConnect.cpp.i
@@ -142,7 +142,7 @@ HelloYMConnect.i: HelloYMConnect.cpp.i
 
 # target to preprocess a source file
 HelloYMConnect.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/HelloYMConnect.dir/build.make CMakeFiles/HelloYMConnect.dir/HelloYMConnect.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/RMSCollector.dir/build.make CMakeFiles/RMSCollector.dir/HelloYMConnect.cpp.i
 .PHONY : HelloYMConnect.cpp.i
 
 HelloYMConnect.s: HelloYMConnect.cpp.s
@@ -150,7 +150,7 @@ HelloYMConnect.s: HelloYMConnect.cpp.s
 
 # target to generate assembly for a file
 HelloYMConnect.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/HelloYMConnect.dir/build.make CMakeFiles/HelloYMConnect.dir/HelloYMConnect.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/RMSCollector.dir/build.make CMakeFiles/RMSCollector.dir/HelloYMConnect.cpp.s
 .PHONY : HelloYMConnect.cpp.s
 
 # Help Target
@@ -161,7 +161,7 @@ help:
 	@echo "... depend"
 	@echo "... edit_cache"
 	@echo "... rebuild_cache"
-	@echo "... HelloYMConnect"
+	@echo "... RMSCollector"
 	@echo "... HelloYMConnect.o"
 	@echo "... HelloYMConnect.i"
 	@echo "... HelloYMConnect.s"

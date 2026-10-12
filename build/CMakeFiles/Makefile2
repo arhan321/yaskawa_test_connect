@@ -63,11 +63,11 @@ CMAKE_BINARY_DIR = /root/ymconnect/HelloYMConnect/build
 # Directory level rules for the build root directory
 
 # The main recursive "all" target.
-all: CMakeFiles/HelloYMConnect.dir/all
+all: CMakeFiles/RMSCollector.dir/all
 .PHONY : all
 
 # The main recursive "codegen" target.
-codegen: CMakeFiles/HelloYMConnect.dir/codegen
+codegen: CMakeFiles/RMSCollector.dir/codegen
 .PHONY : codegen
 
 # The main recursive "preinstall" target.
@@ -75,40 +75,40 @@ preinstall:
 .PHONY : preinstall
 
 # The main recursive "clean" target.
-clean: CMakeFiles/HelloYMConnect.dir/clean
+clean: CMakeFiles/RMSCollector.dir/clean
 .PHONY : clean
 
 #=============================================================================
-# Target rules for target CMakeFiles/HelloYMConnect.dir
+# Target rules for target CMakeFiles/RMSCollector.dir
 
 # All Build rule for target.
-CMakeFiles/HelloYMConnect.dir/all:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/HelloYMConnect.dir/build.make CMakeFiles/HelloYMConnect.dir/depend
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/HelloYMConnect.dir/build.make CMakeFiles/HelloYMConnect.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/root/ymconnect/HelloYMConnect/build/CMakeFiles --progress-num=1,2 "Built target HelloYMConnect"
-.PHONY : CMakeFiles/HelloYMConnect.dir/all
+CMakeFiles/RMSCollector.dir/all:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/RMSCollector.dir/build.make CMakeFiles/RMSCollector.dir/depend
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/RMSCollector.dir/build.make CMakeFiles/RMSCollector.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/root/ymconnect/HelloYMConnect/build/CMakeFiles --progress-num=1,2 "Built target RMSCollector"
+.PHONY : CMakeFiles/RMSCollector.dir/all
 
 # Build rule for subdir invocation for target.
-CMakeFiles/HelloYMConnect.dir/rule: cmake_check_build_system
+CMakeFiles/RMSCollector.dir/rule: cmake_check_build_system
 	$(CMAKE_COMMAND) -E cmake_progress_start /root/ymconnect/HelloYMConnect/build/CMakeFiles 2
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/HelloYMConnect.dir/all
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/RMSCollector.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /root/ymconnect/HelloYMConnect/build/CMakeFiles 0
-.PHONY : CMakeFiles/HelloYMConnect.dir/rule
+.PHONY : CMakeFiles/RMSCollector.dir/rule
 
 # Convenience name for target.
-HelloYMConnect: CMakeFiles/HelloYMConnect.dir/rule
-.PHONY : HelloYMConnect
+RMSCollector: CMakeFiles/RMSCollector.dir/rule
+.PHONY : RMSCollector
 
 # codegen rule for target.
-CMakeFiles/HelloYMConnect.dir/codegen:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/HelloYMConnect.dir/build.make CMakeFiles/HelloYMConnect.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/root/ymconnect/HelloYMConnect/build/CMakeFiles --progress-num=1,2 "Finished codegen for target HelloYMConnect"
-.PHONY : CMakeFiles/HelloYMConnect.dir/codegen
+CMakeFiles/RMSCollector.dir/codegen:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/RMSCollector.dir/build.make CMakeFiles/RMSCollector.dir/codegen
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/root/ymconnect/HelloYMConnect/build/CMakeFiles --progress-num=1,2 "Finished codegen for target RMSCollector"
+.PHONY : CMakeFiles/RMSCollector.dir/codegen
 
 # clean rule for target.
-CMakeFiles/HelloYMConnect.dir/clean:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/HelloYMConnect.dir/build.make CMakeFiles/HelloYMConnect.dir/clean
-.PHONY : CMakeFiles/HelloYMConnect.dir/clean
+CMakeFiles/RMSCollector.dir/clean:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/RMSCollector.dir/build.make CMakeFiles/RMSCollector.dir/clean
+.PHONY : CMakeFiles/RMSCollector.dir/clean
 
 #=============================================================================
 # Special targets to cleanup operation of make.

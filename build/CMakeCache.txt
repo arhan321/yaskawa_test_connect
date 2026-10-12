@@ -22,7 +22,7 @@ CMAKE_AR:FILEPATH=/usr/bin/ar
 
 //Choose the type of build, options are: None Debug Release RelWithDebInfo
 // MinSizeRel ...
-CMAKE_BUILD_TYPE:STRING=
+CMAKE_BUILD_TYPE:STRING=Release
 
 //Enable/Disable color output during build.
 CMAKE_COLOR_MAKEFILE:BOOL=ON
@@ -151,7 +151,7 @@ CMAKE_PROJECT_DESCRIPTION:STATIC=
 CMAKE_PROJECT_HOMEPAGE_URL:STATIC=
 
 //Value Computed by CMake
-CMAKE_PROJECT_NAME:STATIC=HelloYMConnect
+CMAKE_PROJECT_NAME:STATIC=RMS_Yaskawa_Collector
 
 //Value Computed by CMake
 CMAKE_PROJECT_SPDX_LICENSE:STATIC=
@@ -229,6 +229,15 @@ HelloYMConnect_IS_TOP_LEVEL:STATIC=ON
 
 //Value Computed by CMake
 HelloYMConnect_SOURCE_DIR:STATIC=/root/ymconnect/HelloYMConnect
+
+//Value Computed by CMake
+RMS_Yaskawa_Collector_BINARY_DIR:STATIC=/root/ymconnect/HelloYMConnect/build
+
+//Value Computed by CMake
+RMS_Yaskawa_Collector_IS_TOP_LEVEL:STATIC=ON
+
+//Value Computed by CMake
+RMS_Yaskawa_Collector_SOURCE_DIR:STATIC=/root/ymconnect/HelloYMConnect
 
 
 ########################
