@@ -4,7 +4,7 @@
 # compile CXX with /usr/bin/c++
 CXX_DEFINES = 
 
-CXX_INCLUDES = -I/root/ymconnect/HelloYMConnect
+CXX_INCLUDES = -I/root/ymconnect/HelloYMConnect -isystem /usr/include/p11-kit-1 -isystem /usr/include/mit-krb5
 
 CXX_FLAGS = -O3 -DNDEBUG -std=c++17 -Wall -Wextra -Wpedantic
 

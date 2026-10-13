@@ -1,1 +1,1 @@
-/usr/bin/c++ -O3 -DNDEBUG -Wl,--dependency-file=CMakeFiles/RMSCollector.dir/link.d CMakeFiles/RMSCollector.dir/HelloYMConnect.cpp.o -o RMSCollector  -Wl,-rpath,/root/ymconnect/HelloYMConnect /root/ymconnect/HelloYMConnect/libYMConnect.so
+/usr/bin/c++ -O3 -DNDEBUG -Wl,--dependency-file=CMakeFiles/RMSCollector.dir/link.d CMakeFiles/RMSCollector.dir/HelloYMConnect.cpp.o -o HelloYMConnect  -Wl,-rpath,"\$ORIGIN/..:/root/ymconnect/HelloYMConnect" /root/ymconnect/HelloYMConnect/libYMConnect.so /usr/lib/x86_64-linux-gnu/libcurl.so

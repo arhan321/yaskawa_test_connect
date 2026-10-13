@@ -14,6 +14,9 @@
 # EXTERNAL cache entries
 ########################
 
+//Path to a file.
+BOOST_JSON_INCLUDE_DIR:PATH=/usr/include
+
 //Path to a program.
 CMAKE_ADDR2LINE:FILEPATH=/usr/bin/addr2line
 
@@ -230,6 +233,12 @@ HelloYMConnect_IS_TOP_LEVEL:STATIC=ON
 //Value Computed by CMake
 HelloYMConnect_SOURCE_DIR:STATIC=/root/ymconnect/HelloYMConnect
 
+//Arguments to supply to pkg-config
+PKG_CONFIG_ARGN:STRING=
+
+//pkg-config executable
+PKG_CONFIG_EXECUTABLE:FILEPATH=/usr/bin/pkg-config
+
 //Value Computed by CMake
 RMS_Yaskawa_Collector_BINARY_DIR:STATIC=/root/ymconnect/HelloYMConnect/build
 
@@ -238,6 +247,9 @@ RMS_Yaskawa_Collector_IS_TOP_LEVEL:STATIC=ON
 
 //Value Computed by CMake
 RMS_Yaskawa_Collector_SOURCE_DIR:STATIC=/root/ymconnect/HelloYMConnect
+
+//Path to a library.
+pkgcfg_lib_LIBCURL_curl:FILEPATH=/usr/lib/x86_64-linux-gnu/libcurl.so
 
 
 ########################
@@ -322,6 +334,8 @@ CMAKE_GENERATOR_INSTANCE:INTERNAL=
 CMAKE_GENERATOR_PLATFORM:INTERNAL=
 //Name of generator toolset.
 CMAKE_GENERATOR_TOOLSET:INTERNAL=
+//Test CMAKE_HAVE_LIBC_PTHREAD
+CMAKE_HAVE_LIBC_PTHREAD:INTERNAL=1
 //Source directory with the top level CMakeLists.txt file for this
 // project
 CMAKE_HOME_DIRECTORY:INTERNAL=/root/ymconnect/HelloYMConnect
@@ -391,4 +405,52 @@ CMAKE_TAPI-ADVANCED:INTERNAL=1
 CMAKE_UNAME:INTERNAL=/usr/bin/uname
 //ADVANCED property for variable: CMAKE_VERBOSE_MAKEFILE
 CMAKE_VERBOSE_MAKEFILE-ADVANCED:INTERNAL=1
+//Details about finding PkgConfig
+FIND_PACKAGE_MESSAGE_DETAILS_PkgConfig:INTERNAL=[/usr/bin/pkg-config][v2.5.1()]
+//Details about finding Threads
+FIND_PACKAGE_MESSAGE_DETAILS_Threads:INTERNAL=[TRUE][v()]
+LIBCURL_CFLAGS:INTERNAL=-I/usr/include/x86_64-linux-gnu;-I/usr/include;-isystem;/usr/include/mit-krb5;-isystem;/usr/include/mit-krb5;-I/usr/include/p11-kit-1
+LIBCURL_CFLAGS_I:INTERNAL=
+LIBCURL_CFLAGS_OTHER:INTERNAL=
+LIBCURL_FOUND:INTERNAL=1
+LIBCURL_INCLUDEDIR:INTERNAL=/usr/include/x86_64-linux-gnu
+LIBCURL_INCLUDE_DIRS:INTERNAL=/usr/include/x86_64-linux-gnu;/usr/include;/usr/include/p11-kit-1;/usr/include/mit-krb5;/usr/include/mit-krb5
+LIBCURL_LDFLAGS:INTERNAL=-L/usr/lib/x86_64-linux-gnu;-lcurl
+LIBCURL_LDFLAGS_OTHER:INTERNAL=
+LIBCURL_LIBDIR:INTERNAL=/usr/lib/x86_64-linux-gnu
+LIBCURL_LIBRARIES:INTERNAL=curl
+LIBCURL_LIBRARY_DIRS:INTERNAL=/usr/lib/x86_64-linux-gnu
+LIBCURL_LIBS:INTERNAL=
+LIBCURL_LIBS_L:INTERNAL=
+LIBCURL_LIBS_OTHER:INTERNAL=
+LIBCURL_LIBS_PATHS:INTERNAL=
+LIBCURL_MODULE_NAME:INTERNAL=libcurl
+LIBCURL_PREFIX:INTERNAL=/usr
+LIBCURL_STATIC_CFLAGS:INTERNAL=-I/usr/include/x86_64-linux-gnu;-I/usr/include;-isystem;/usr/include/mit-krb5;-isystem;/usr/include/mit-krb5;-I/usr/include/p11-kit-1;-DCURL_STATICLIB
+LIBCURL_STATIC_CFLAGS_I:INTERNAL=
+LIBCURL_STATIC_CFLAGS_OTHER:INTERNAL=-isystem;/usr/include/mit-krb5;-isystem;/usr/include/mit-krb5;-DCURL_STATICLIB
+LIBCURL_STATIC_INCLUDE_DIRS:INTERNAL=/usr/include/x86_64-linux-gnu;/usr/include;/usr/include/p11-kit-1
+LIBCURL_STATIC_LDFLAGS:INTERNAL=-L/usr/lib/x86_64-linux-gnu;-lcurl;-llber;-lldap;-llber;-lssh2;-lssl;-lcrypto;-lcrypto;-lz;-lbrotlidec;-lbrotlicommon;-lzstd;-pthread;-L/usr/lib/x86_64-linux-gnu/mit-krb5;-lgssapi_krb5;-lkrb5;-lk5crypto;-lcom_err;-lkrb5support;-lssl;-lpsl;-lssh2;-L/usr/lib/x86_64-linux-gnu;-lssl;-L/usr/lib/x86_64-linux-gnu;-L/usr/lib/x86_64-linux-gnu;-lz;-lgpg-error;-lcrypto;-l:libjitterentropy.a;-lzstd;-ldl;-pthread;-lz;-lrtmp;-lz;-lgmp;-lgnutls;-lgmp;-lunistring;-latomic;-ltasn1;-lidn2;-L/usr/lib/x86_64-linux-gnu;-lunistring;-lp11-kit;-lhogweed;-lgmp;-lnettle;-lnghttp2
+LIBCURL_STATIC_LDFLAGS_OTHER:INTERNAL=-pthread;-pthread
+LIBCURL_STATIC_LIBDIR:INTERNAL=
+LIBCURL_STATIC_LIBRARIES:INTERNAL=curl;lber;ldap;lber;ssh2;ssl;crypto;crypto;z;brotlidec;brotlicommon;zstd;gssapi_krb5;krb5;k5crypto;com_err;krb5support;ssl;psl;ssh2;ssl;z;gpg-error;crypto;:libjitterentropy.a;zstd;dl;z;rtmp;z;gmp;gnutls;gmp;unistring;atomic;tasn1;idn2;unistring;p11-kit;hogweed;gmp;nettle;nghttp2
+LIBCURL_STATIC_LIBRARY_DIRS:INTERNAL=/usr/lib/x86_64-linux-gnu;/usr/lib/x86_64-linux-gnu/mit-krb5;/usr/lib/x86_64-linux-gnu;/usr/lib/x86_64-linux-gnu;/usr/lib/x86_64-linux-gnu;/usr/lib/x86_64-linux-gnu
+LIBCURL_STATIC_LIBS:INTERNAL=
+LIBCURL_STATIC_LIBS_L:INTERNAL=
+LIBCURL_STATIC_LIBS_OTHER:INTERNAL=
+LIBCURL_STATIC_LIBS_PATHS:INTERNAL=
+LIBCURL_VERSION:INTERNAL=8.18.0
+LIBCURL_libcurl_INCLUDEDIR:INTERNAL=
+LIBCURL_libcurl_LIBDIR:INTERNAL=
+LIBCURL_libcurl_PREFIX:INTERNAL=
+LIBCURL_libcurl_VERSION:INTERNAL=
+//ADVANCED property for variable: PKG_CONFIG_ARGN
+PKG_CONFIG_ARGN-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: PKG_CONFIG_EXECUTABLE
+PKG_CONFIG_EXECUTABLE-ADVANCED:INTERNAL=1
+__pkg_config_arguments_LIBCURL:INTERNAL=REQUIRED;IMPORTED_TARGET;libcurl
+__pkg_config_checked_LIBCURL:INTERNAL=1
+//ADVANCED property for variable: pkgcfg_lib_LIBCURL_curl
+pkgcfg_lib_LIBCURL_curl-ADVANCED:INTERNAL=1
+prefix_result:INTERNAL=/usr/lib/x86_64-linux-gnu
 

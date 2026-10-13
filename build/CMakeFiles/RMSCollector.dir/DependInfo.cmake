@@ -9,7 +9,7 @@ set(CMAKE_DEPENDS_LANGUAGES
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
   "/root/ymconnect/HelloYMConnect/HelloYMConnect.cpp" "CMakeFiles/RMSCollector.dir/HelloYMConnect.cpp.o" "gcc" "CMakeFiles/RMSCollector.dir/HelloYMConnect.cpp.o.d"
-  "" "RMSCollector" "gcc" "CMakeFiles/RMSCollector.dir/link.d"
+  "" "HelloYMConnect" "gcc" "CMakeFiles/RMSCollector.dir/link.d"
   )
 
 # Targets to which this target links which contain Fortran sources.

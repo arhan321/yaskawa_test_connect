@@ -2,8 +2,8 @@ file(REMOVE_RECURSE
   "CMakeFiles/RMSCollector.dir/link.d"
   "CMakeFiles/RMSCollector.dir/HelloYMConnect.cpp.o"
   "CMakeFiles/RMSCollector.dir/HelloYMConnect.cpp.o.d"
-  "RMSCollector"
-  "RMSCollector.pdb"
+  "HelloYMConnect"
+  "HelloYMConnect.pdb"
 )
 
 # Per-language clean rules from dependency scanning.

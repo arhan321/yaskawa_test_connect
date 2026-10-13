@@ -346,7 +346,7 @@ CMakeFiles/RMSCollector.dir/HelloYMConnect.cpp.o: /root/ymconnect/HelloYMConnect
   /usr/lib/gcc/x86_64-linux-gnu/15/include/stddef.h \
   /usr/lib/gcc/x86_64-linux-gnu/15/include/stdint.h
 
-RMSCollector: /lib64/ld-linux-x86-64.so.2 \
+HelloYMConnect: /lib64/ld-linux-x86-64.so.2 \
   /root/ymconnect/HelloYMConnect/libYMConnect.so \
   /usr/lib/x86_64-linux-gnu/Scrt1.o \
   /usr/lib/x86_64-linux-gnu/crti.o \
