@@ -39,3 +39,15 @@ Press `Ctrl+C` to stop (SIGINT). `SIGTERM` is also handled. Note that build/comp
 - Use a unique `--robot-id` for each process; daily JSONL files are separated per robot. Multiple processes may monitor separate robots, but this is not a validated multi-robot scheduler.
 - No alarm history, controller state, job monitoring, I/O, predictive maintenance, or multi-robot scheduling is claimed for this first iteration.
 - IMPORTANT: Confirm sampling frequency and network access with OT / maintenance engineers before live production deployment.
+
+
+
+```
+cara running 
+cmake -S . -B build -DCMAKE_BUILD_TYPE=Release
+make -C build -j$(nproc)
+
+LD_LIBRARY_PATH="$PWD:$LD_LIBRARY_PATH" \
+./build/HelloYMConnect
+
+```
